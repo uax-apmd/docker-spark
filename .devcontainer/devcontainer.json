@@ -1,0 +1,8 @@
+{
+  "name": "spark-dev",
+  "build": { "dockerfile": "Dockerfile" },
+  "remoteUser": "root",
+  "forwardPorts": [7077, 8080, 4040, 8888],
+  "postCreateCommand": "bash /workspaces/scripts/start-spark.sh",
+  "features": {}
+}
